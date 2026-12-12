@@ -1,0 +1,19 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+app/build/
+# 签名文件与密钥不入库
+*.jks
+*.keystore
+
+# 构建产物
+*.apk
+*.aab
+release/
